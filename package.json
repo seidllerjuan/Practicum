@@ -1,0 +1,23 @@
+{
+  "name": "practicum",
+  "version": "1.0.0",
+  "description": "bi-clientes/\r │\r ├── src/\r │   ├── config/\r │   │   ├── db.js\r │   │   ├── env.js\r │   │   └── powerbi.js\r │   │\r │   ├── models/\r │   │   ├── Cliente.model.js\r │   │   ├── Venta.model.js\r │   │   ├── Producto.model.js\r │   │   ├── Segmentacion.model.js\r │   │   └── Kpi.model.js\r │   │\r │   ├── controllers/\r │   │   ├── clientes.controller.js\r │   │   ├── ventas.controller.js\r │   │   ├── segmentacion.controller.js\r │   │   ├── kpis.controller.js\r │   │   └── dashboard.controller.js\r │   │\r │   ├── routes/\r │   │   ├── clientes.routes.js\r │   │   ├── ventas.routes.js\r │   │   ├── segmentacion.routes.js\r │   │   ├── kpis.routes.js\r │   │   └── index.js\r │   │\r │   ├── services/\r │   │   ├── etl.service.js\r │   │   ├── segmentacion.service.js\r │   │   ├── prediccion.service.js\r │   │   └── kpis.service.js\r │   │\r │   ├── middlewares/\r │   │   ├── auth.middleware.js\r │   │   ├── error.middleware.js\r │   │   └── validation.middleware.js\r │   │\r │   ├── views/\r │   │   ├── dashboard.html\r │   │   ├── clientes.html\r │   │   └── kpis.html\r │   │\r │   ├── public/\r │   │   ├── css/\r │   │   ├── js/\r │   │   └── assets/\r │   │\r │   ├── utils/\r │   │   ├── logger.js\r │   │   ├── helpers.js\r │   │   └── constants.js\r │   │\r │   └── app.js\r │\r ├── database/\r │   ├── schema.sql\r │   ├── views.sql\r │   ├── seeds.sql\r │   └── star_schema.sql\r │\r ├── powerbi/\r │   ├── datasets.md\r │   └── dashboards.pbix\r │\r ├── docs/\r │   ├── arquitectura.md\r │   ├── api.md\r │   └── riesgos.md\r │\r ├── .env\r ├── .gitignore\r ├── package.json\r └── README.md",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.16.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

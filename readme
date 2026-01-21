@@ -1,0 +1,78 @@
+El objetivo final es este 
+
+bi-clientes/
+│
+├── src/
+│   ├── config/
+│   │   ├── db.js
+│   │   ├── env.js
+│   │   └── powerbi.js
+│   │
+│   ├── models/
+│   │   ├── Cliente.model.js
+│   │   ├── Venta.model.js
+│   │   ├── Producto.model.js
+│   │   ├── Segmentacion.model.js
+│   │   └── Kpi.model.js
+│   │
+│   ├── controllers/
+│   │   ├── clientes.controller.js
+│   │   ├── ventas.controller.js
+│   │   ├── segmentacion.controller.js
+│   │   ├── kpis.controller.js
+│   │   └── dashboard.controller.js
+│   │
+│   ├── routes/
+│   │   ├── clientes.routes.js
+│   │   ├── ventas.routes.js
+│   │   ├── segmentacion.routes.js
+│   │   ├── kpis.routes.js
+│   │   └── index.js
+│   │
+│   ├── services/
+│   │   ├── etl.service.js
+│   │   ├── segmentacion.service.js
+│   │   ├── prediccion.service.js
+│   │   └── kpis.service.js
+│   │
+│   ├── middlewares/
+│   │   ├── auth.middleware.js
+│   │   ├── error.middleware.js
+│   │   └── validation.middleware.js
+│   │
+│   ├── views/
+│   │   ├── dashboard.html
+│   │   ├── clientes.html
+│   │   └── kpis.html
+│   │
+│   ├── public/
+│   │   ├── css/
+│   │   ├── js/
+│   │   └── assets/
+│   │
+│   ├── utils/
+│   │   ├── logger.js
+│   │   ├── helpers.js
+│   │   └── constants.js
+│   │
+│   └── app.js
+│
+├── database/
+│   ├── schema.sql
+│   ├── views.sql
+│   ├── seeds.sql
+│   └── star_schema.sql
+│
+├── powerbi/
+│   ├── datasets.md
+│   └── dashboards.pbix
+│
+├── docs/
+│   ├── arquitectura.md
+│   ├── api.md
+│   └── riesgos.md
+│
+├── .env
+├── .gitignore
+├── package.json
+└── README.md
